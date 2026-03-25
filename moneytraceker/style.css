@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+h1 {
+  text-align: center;
+}
+
+.inc-exp-container {
+  display: flex;
+  justify-content: space-between;
+  background: #334155;
+  padding: 10px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.money.plus {
+  color: #22c55e;
+}
+
+.money.minus {
+  color: #ef4444;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  background: #475569;
+  padding: 10px;
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  border-right: 5px solid;
+}
+
+.list li.plus {
+  border-color: #22c55e;
+}
+
+.list li.minus {
+  border-color: #ef4444;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: #3b82f6;
+  border: none;
+  color: white;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
